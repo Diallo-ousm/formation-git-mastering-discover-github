@@ -1,2 +1,2 @@
 bonjour Git
-<dev> je suis une fille sympa<dev>
+<dev> je suis une fille sympa!<dev>
