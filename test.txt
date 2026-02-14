@@ -1,3 +1,7 @@
 bonjour Git
+<<<<<<< HEAD
 <dev> je suis une fille sympa!<dev>
 la quelle des diallos sont gentilles
+=======
+<dev> je suis une fille sympa!<dev>
+>>>>>>> 09f1754 (ajoute:!)
